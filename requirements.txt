@@ -1,0 +1,4 @@
+# Versions checked against releases available on 2026-12-28.
+google-adk[mcp]==2.17.1
+mcp==2.4.1
+python-dotenv>=1.0,<2.0

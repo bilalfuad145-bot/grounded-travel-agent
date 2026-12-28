@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ADK local state and logs
+.adk/
+*.db
+*.sqlite3
+*.log
+
+# Editors / OS
+.vscode/*.local.json
+.idea/
+.DS_Store
+Thumbs.db
